@@ -13,7 +13,7 @@ The game is in a stage, where public advertising and contact would be appropiate
 * Twitter, with updates
 * Some other sites, with updates
 
-=> The thing about that is: should we have a central place for the "updates and communication" or replicate it in many places? It definitely represents some work to update many places. If a centralplace, which one?
+=> The thing about that is: should we have a central place for the "updates and communication" or replicate it in many places? It definitely represents some work to update many places. If a central place, which one?
 
 I don't know what you intend as to market the game, but contacting or uploading the game to places such as Y8 might be of interest too. 
 => That is probably right, but I'd wait until it's in a more polished stage.
