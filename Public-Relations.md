@@ -12,11 +12,34 @@ Here comes a sample post telling about this project. You're welcome to improve i
 
 ## Communities to tell about
 
-*
-*
-*
-*
-*
+on the top of my head...
+
+Mixed:
+
+* reddit
+* teamups (http://www.teamups.net/teamup/858/Sky-Troops)
+
+Developers:
+
+* Haxe mailing list (https://groups.google.com/forum/?hl=en#!topic/haxelang/IIzYmE-BrYU)
+* html5gamedevs.com
+* gamedev.net
+* tigsource.com
+* indiegamer.com
+
+Artists:
+
+* deviantart.com
+
+Music/sounds:
+
+* ?
+
+Playtesters/enthousiasts:
+
+* armorgames
+* kongregate
+* newsground
 
 ## Writing press releases to the medias
 
