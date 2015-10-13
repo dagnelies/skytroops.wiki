@@ -4,6 +4,19 @@ The game is in a stage, where public advertising and contact would be appropiate
 
 While the game is in development, we should focus on attracting contributors or people genuily interested in the project. A single fan is better than dozens of uninterested folks. That's why I would focus on developers, open source, artists, music communities.
  
+## Project Presentation
+
+Here comes a sample post telling about this project. You're welcome to improve it.
+
+> TODO
+
+## Communities to tell about
+
+*
+*
+*
+*
+*
 
 ## Writing press releases to the medias
 
