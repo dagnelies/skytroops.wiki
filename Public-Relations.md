@@ -39,7 +39,7 @@ Playtesters/enthousiasts:
 
 * armorgames
 * kongregate
-* newsground
+* newgrounds
 
 ## Writing press releases to the medias
 
