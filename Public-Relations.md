@@ -63,7 +63,7 @@ Playtesters/enthousiasts:
 * kongregate
 * newgrounds
 * IGN
-* Metacritic
+* Gamespot
 
 ## Writing press releases to the medias
 
