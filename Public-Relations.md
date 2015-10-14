@@ -1,4 +1,26 @@
 # Public Relations
+**Press release:**
+> Contact: Andreas Hansen
+PR Manager
+shfcmil@gmail.com
+
+Sky Troops – HTML5 Space Shooter mobile and PC game in development
+Sky Troops is a ambitious game currently in development, programmed by Arnaud. The game is in development with a playable demo, targeted for fun gaming and mobile/PC platforms. 
+
+Arnaud Dagnelies is a well respected programmer, having worked on the project for some time. The project has been developed with help from community contributors as well, in an open style where all peoples advices and ideas has been taken seriously and some implemented into the game. 
+
+The game will be released within (when?), though some things are still uncertain about the future, and much of the outcome of a release depends on the community and the media. A game truly build on fans. 
+
+In short turns, Sky Troops is about navigating a Sky Ship through all sorts of obstacles while shooting as many enemy ships as possible. The players score is... (I need a good description of the game + all the game mechanics and keyboard controls, all that sort of stuff. I have four pictures from in-game that we can decorate with short text like a picture of the sky ship you're controlling in game shooting with the text: “You navigate the directions of the shooting with the mouse. Shoot as many as you can!” that kind of thing.) 
+
+Programming has always been a hobby for Arnaud, a very enjoyable hobby. “(quote from you about your personal motivation to create this game)”
+
+Sky Troops will be available on PC and possibly mobile platforms (Android and iOS) too. Further details remains uncertain. Below is a demo version of the game. We would dearly respect, if you kept this version of the game for your self, only testing it and reviewing it. The game is still in development, changes and fixes are to be made, and therefore we prefer the demo version to not be “published” or linked to in any way, as this will destroy chances of commercially distributing the game if that's what will be decided.
+
+http://dagnelies.github.io/skytroops/bin/
+
+Arnaud Dagnelies is a 33 years old experienced programmer, having always enjoyed to make games. He is the father to a one year old son/daughter (?). Arnaud works as a software developer, and he has made games before, including “Creatues of Gaia”. > 
+
 
 The game is in a stage, where public advertising and contact would be appropiate.
 
