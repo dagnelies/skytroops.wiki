@@ -62,6 +62,8 @@ Playtesters/enthousiasts:
 * armorgames
 * kongregate
 * newgrounds
+* IGN
+* Metacritic
 
 ## Writing press releases to the medias
 
